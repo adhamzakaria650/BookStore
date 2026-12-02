@@ -3,7 +3,7 @@ using BookStore.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
-namespace BookStore.Utilites
+namespace BookStore.Utilites.DbInitializer
 {
     public class DBInitializer : IDBInitializer
     {

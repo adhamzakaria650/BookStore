@@ -1,4 +1,4 @@
-﻿namespace BookStore.Utilites
+﻿namespace BookStore.Utilites.DbInitializer
 {
     public interface IDBInitializer
     {

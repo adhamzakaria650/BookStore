@@ -5,6 +5,9 @@ using Microsoft.EntityFrameworkCore.SqlServer;
 using Microsoft.EntityFrameworkCore;
 using BookStore.Models;
 using Microsoft.AspNetCore.Identity;
+using BookStore.Utilites.DbInitializer;
+using BookStore.Utilites.EmailSender;
+using BookStore.Utilites.Repo;
 namespace BookStore
 {
     public class Program
@@ -34,6 +37,9 @@ namespace BookStore
             // 3. Register your DbInitializer
             builder.Services.AddScoped<IDBInitializer, DBInitializer>();
             builder.Services.AddScoped<IEmailSender, EmailSender>();
+            builder.Services.AddScoped<IRepo<Book>,Repo<Book>>();
+            builder.Services.AddScoped<IRepo<Category>, Repo<Category>>();
+            builder.Services.AddScoped<IRepo<AuthorBook>, Repo<AuthorBook>>();
             var app = builder.Build();
 
 

@@ -1,6 +1,7 @@
 ﻿using BookStore.Data;
 using BookStore.DTOs.Response;
 using BookStore.Models;
+using BookStore.Utilites.EmailSender;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;

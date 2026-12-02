@@ -1,7 +1,7 @@
 ﻿using System.Net;
 using System.Net.Mail;
 
-namespace BookStore.Utilites
+namespace BookStore.Utilites.EmailSender
 {
     public class EmailSender : IEmailSender
     {
