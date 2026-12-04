@@ -40,6 +40,8 @@ namespace BookStore
             builder.Services.AddScoped<IRepo<Book>,Repo<Book>>();
             builder.Services.AddScoped<IRepo<Category>, Repo<Category>>();
             builder.Services.AddScoped<IRepo<AuthorBook>, Repo<AuthorBook>>();
+            builder.Services.AddScoped<IRepo<Cart>, Repo<Cart>>();
+            builder.Services.AddScoped<IRepo<Wishlist>, Repo<Wishlist>>();
             var app = builder.Build();
 
 

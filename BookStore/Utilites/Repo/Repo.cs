@@ -10,7 +10,7 @@ namespace BookStore.Utilites.Repo
         private readonly ApplicationDbContext _context;
         private readonly DbSet<T> _DbSet;
 
-        public Repo(ApplicationDbContext context, DbSet<T> dbSet)
+        public Repo(ApplicationDbContext context)
         {
             _context = context;
             _DbSet = _context.Set<T>();

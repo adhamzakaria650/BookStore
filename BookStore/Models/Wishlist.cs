@@ -9,7 +9,7 @@ namespace BookStore.Models
         public string UserId { get; set; }
         [ForeignKey(nameof(UserId))]
         public ApplicationUser ApplicationUser { get; set; }
-        public string BookId { get; set; }
+        public int BookId { get; set; }
         [ForeignKey(nameof(BookId))]
         public Book Book{ get; set; }
     }

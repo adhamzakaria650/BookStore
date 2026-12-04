@@ -16,5 +16,6 @@ namespace BookStore.Data
         public DbSet<Cart> Carts{ get; set; }
         public DbSet<AuthorBook> AuthorBooks { get; set; }
         public DbSet<OTP> OTPs { get; set; }
+        public DbSet<Wishlist> Wishlists { get; set; }
     }
 }
