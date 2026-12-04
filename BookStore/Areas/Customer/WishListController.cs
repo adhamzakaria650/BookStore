@@ -14,10 +14,11 @@ namespace BookStore.Areas.Customer
         private readonly IRepo<Wishlist> _wishListRepo;
         private readonly IRepo<Book> _bookRepo;
 
-        public WishListController(UserManager<ApplicationUser> userManager, IRepo<Wishlist> wishListRepo)
+        public WishListController(UserManager<ApplicationUser> userManager, IRepo<Wishlist> wishListRepo, IRepo<Book> bookRepo)
         {
             _userManager = userManager;
             _wishListRepo = wishListRepo;
+            _bookRepo = bookRepo;
         }
         [HttpGet(nameof(ShowWishList))]
         public async Task<IActionResult> ShowWishList()

@@ -15,7 +15,6 @@ namespace BookStore
         public static async Task Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-
             // Add services to the container.
 
             builder.Services.AddControllers();
@@ -29,7 +28,7 @@ namespace BookStore
                 options => options.UseSqlServer(connectionString));
             builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
             {
-
+                options.Lockout.MaxFailedAccessAttempts = 5;
             })
               .AddEntityFrameworkStores<ApplicationDbContext>()
               .AddDefaultTokenProviders();
@@ -42,6 +41,8 @@ namespace BookStore
             builder.Services.AddScoped<IRepo<AuthorBook>, Repo<AuthorBook>>();
             builder.Services.AddScoped<IRepo<Cart>, Repo<Cart>>();
             builder.Services.AddScoped<IRepo<Wishlist>, Repo<Wishlist>>();
+            builder.Services.AddScoped<IRepo<Author>, Repo<Author>>();
+            builder.Services.AddScoped<IRepo<Publisher>, Repo<Publisher>>();
             var app = builder.Build();
 
 
